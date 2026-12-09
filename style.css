@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #4f46e5;
+  --primary-hover: #4338ca;
+  --text-color: #1e293b;
+  --secondary-text: #64748b;
+  --muted-color: #94a3b8;
+  --white-color: #ffffff;
+  --background-color: #f8fafc;
+  --border-color: #e2e8f0;
+  --input-border: #cbd5e1;
+  --danger-color: #ef4444;
+  --danger-hover: #dc2626;
+  --success-color: #16a34a;
+
+  --body-background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  --light-background: #f1f5f9;
+  --hover-background: #fafaff;
+  --primary-light: #e0e7ff;
+
+  --main-shadow: 0 15px 45px rgba(15, 23, 42, 0.08);
+  --focus-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --motion-fast: all 0.2s;
+  --motion-standard: all 0.25s;
+  --motion-slow: all 0.3s;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--body-background);
+  min-height: 100vh;
+  padding: 40px var(--space-md);
+  color: var(--text-color);
+}
+
+.app-container {
+  width: 100%;
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: var(--space-xl);
+  height: 600px;
+  border-radius: 20px;
+  box-shadow: var(--main-shadow);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.logo-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: var(--primary-color);
+  border-radius: var(--space-sm);
+  font-size: 22px;
+  font-weight: bolder;
+}
+
+.logo h1 {
+  font-size: 30px;
+}
+
+.app-header p {
+  color: var(--secondary-text);
+  font-size: 15px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.stat-card {
+  background: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 18px 10px;
+  text-align: center;
+}
+
+.stat-card span {
+  font-size: 14px;
+  color: var(--secondary-text);
+}
+
+.stat-card h2 {
+  color: var(--primary-color);
+  font-size: 25px;
+  margin-top: 8px;
+}
+
+.task-form-section h2 {
+  font-size: 20px;
+  margin-bottom: var(--space-md);
+}
+
+#taskForm {
+  
+}
