@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A modern To-Do List App built with HTML, CSS and JavaScript."
+    />
+    <title>TaskFlow | To-Do List</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="https://kit.fontawesome.com/7c92364311.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <main class="app-container">
+      <!-- Header -->
+      <header class="app-header">
+        <div class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-check"></i></span>
+          <h1>TaskFlow</h1>
+        </div>
+        <p>Organize your day, one task at a time.</p>
+      </header>
+
+      <!-- Task Statistics -->
+       <section class="stats">
+        <div class="stat-card">
+          <span>Total Tasks</span>
+          <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="stat-card">
+          <span>Completed</span>
+          <h2 id="completedTasks">0</h2>
+        </div>
+        <div class="stat-card">
+          <span>Remaining</span>
+          <h2 id="remainingTasks">0</h2>
+        </div>
+       </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
