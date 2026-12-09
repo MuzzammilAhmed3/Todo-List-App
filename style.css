@@ -143,9 +143,6 @@ body {
 }
 
 #submitBtn {
-  display: flex;
-  align-items: center;
-  gap: 4px;
   border: none;
   background: var(--primary-color);
   color: var(--white-color);
@@ -206,4 +203,5 @@ body {
 
 .clear-btn:hover {
   color: var(--danger-hover);
+  text-decoration: underline;
 }
