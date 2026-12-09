@@ -23,7 +23,7 @@
       </header>
 
       <!-- Task Statistics -->
-       <section class="stats">
+      <section class="stats">
         <div class="stat-card">
           <span>Total Tasks</span>
           <h2 id="totalTasks">0</h2>
@@ -36,8 +36,27 @@
           <span>Remaining</span>
           <h2 id="remainingTasks">0</h2>
         </div>
-       </section>
+      </section>
 
+      <!-- Add Task -->
+      <section class="task-form-section">
+        <h2>My Tasks</h2>
+        <form id="taskForm">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="What needs to be done?"
+            maxlength="120"
+            autocomplete="off"
+            required
+          />
+
+          <button type="submit" id="submitBtn">
+            <i class="fa-solid fa-plus"></i>
+            Add Task
+          </button>
+        </form>
+      </section>
     </main>
 
     <script src="./script.js"></script>
