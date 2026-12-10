@@ -205,3 +205,116 @@ body {
   color: var(--danger-hover);
   text-decoration: underline;
 }
+
+.task-list {
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border: 1px solid var(--border-color);
+  border-radius: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  transition: var(--motion-fast) ease;
+  animation: fadeIn 0.25s ease;
+}
+
+.task-item:hover {
+  border-color: #c7d2fe;
+  background: var(--hover-background);
+}
+
+.checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 19px;
+  height: 19px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.task-checkbox {
+  position: relative;
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #9ca3af;
+  border-radius: 6px;
+  background-color: var(--white-color);
+  transition: all 0.15s ease;
+}
+
+.task-checkbox::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: 1px solid #ffffff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0);
+  transition: all 0.15s ease;
+}
+
+.checkbox:checked + .task-checkbox {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.checkbox:checked + .task-checkbox::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.task-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+
+.task-item.completed .task-text {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.action-btn {
+  border: none;
+  background: var(--light-background);
+  padding: 8px var(--space-sm);
+  border-radius: 7px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 45px var(--space-md);
+  color: var(--secondary-text);
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: var(--space-sm);
+}
+
+.empty-state h3 {
+  color: #334155;
+  margin-bottom: var(--space-xs);
+}
+
+.empty-state p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.empty-state.hidden {
+  display: none;
+}
