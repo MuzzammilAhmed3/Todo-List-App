@@ -120,7 +120,7 @@ body {
   margin-bottom: 14px;
 }
 
-#taskForm {
+.taskForm {
   display: flex;
   gap: var(--space-sm);
 }
