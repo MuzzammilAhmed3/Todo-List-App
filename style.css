@@ -141,7 +141,7 @@ body {
   box-shadow: var(--focus-shadow);
 }
 
-#submitBtn {
+.submitBtn {
   border: none;
   background: var(--primary-color);
   color: var(--white-color);
