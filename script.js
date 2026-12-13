@@ -46,7 +46,35 @@ const renderTasks = () => {
     });
   }
 
-  console.log(filteredTasks);
+  emptyState.classList.toggle("hidden", filteredTasks.length > 0);
+
+  if (filteredTasks.length === 0) {
+    if (tasks.length > 0) {
+      emptyState.querySelector("h3").textContent = "No matching tasks!";
+
+      emptyState.querySelector("p").textContent = "Try selecting another filter.";
+    } else {
+      emptyState.querySelector("h3").textContent = "No tasks yet!";
+
+      emptyState.querySelector("p").textContent = "Add your first task and start being productive.";
+    }
+  }
+
+  filteredTasks.forEach((task) => {
+    taskList.innerHTML += `<li class="task-item">
+              <input type="checkbox" class="checkbox" />
+              <span class="task-checkbox"></span>
+
+            <span class="task-text">${task.text}</span>
+
+            <div class="task-actions">
+              <button type="button" class="action-btn edit-btn" data-action="edit">Edit</button>
+              <button type="button" class="action-btn delete-btn" data-action="delete">
+                Delete
+              </button>
+            </div>
+          </li>`;
+  });
 };
 
 // Add New Task
