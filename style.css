@@ -153,7 +153,7 @@ body {
   transition: var(--motion-fast) ease;
 }
 
-#submitBtn:hover {
+.submitBtn:hover {
   background: var(--primary-hover);
 }
 
