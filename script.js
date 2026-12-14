@@ -97,10 +97,7 @@ const renderTasks = () => {
 const addTask = () => {
   const taskText = taskInput.value.trim();
 
-  if (taskText === "") {
-    alert("Please Fill this Field");
-    return;
-  }
+  if (taskText === "") return;
 
   let id = 1;
 
