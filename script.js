@@ -29,6 +29,20 @@ const saveTask = () => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 };
 
+const updateStats = () => {
+  const total = tasks.length;
+
+  const completed = tasks.filter((task) => {
+    return task.completed;
+  }).length;
+
+  const remaining = total - completed;
+
+  totalTasks.textContent = total;
+  completedTasks.textContent = completed;
+  remainingTasks.textContent = remaining;
+};
+
 const renderTasks = () => {
   taskList.innerHTML = "";
 
@@ -61,7 +75,7 @@ const renderTasks = () => {
   }
 
   filteredTasks.forEach((task) => {
-    taskList.innerHTML += `<li class="task-item">
+    taskList.innerHTML += `${task.completed ? `<li class="task-item completed">` : `<li class="task-item">`}
               <input type="checkbox" class="checkbox" />
               <span class="task-checkbox"></span>
 
