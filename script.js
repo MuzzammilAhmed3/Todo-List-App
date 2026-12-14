@@ -76,7 +76,7 @@ const renderTasks = () => {
 
   filteredTasks.forEach((task) => {
     taskList.innerHTML += `${task.completed ? `<li class="task-item completed">` : `<li class="task-item">`}
-              <input type="checkbox" class="checkbox" />
+              ${task.completed ? `<input type="checkbox" class="checkbox" checked />` : `<input type="checkbox" class="checkbox" />`}
               <span class="task-checkbox"></span>
 
             <span class="task-text">${task.text}</span>
@@ -89,6 +89,8 @@ const renderTasks = () => {
             </div>
           </li>`;
   });
+
+  updateStats();
 };
 
 // Add New Task
