@@ -76,7 +76,7 @@ const renderTasks = () => {
   }
 
   filteredTasks.forEach((task) => {
-    taskList.innerHTML += `${task.completed ? `<li class="task-item completed">` : `<li class="task-item">`}
+    taskList.innerHTML += `${task.completed ? `<li class="task-item completed" data-id="${task.id}">` : `<li class="task-item" data-id="${task.id}">`}
               ${task.completed ? `<input type="checkbox" class="checkbox" checked />` : `<input type="checkbox" class="checkbox" />`}
               <span class="task-checkbox"></span>
 
@@ -141,10 +141,23 @@ const addTask = () => {
 const editTask = (ele) => {
   const taskItem = ele.closest(".task-item");
 
-  const taskText = taskItem.querySelector(".task-text").textContent
+  const taskText = taskItem.querySelector(".task-text").textContent;
 
-  taskInput.value = editTaskText;
+  const taskIndex = Array.from(taskList.children).indexOf(taskItem);
+
+  const filteredTasks = tasks.filter((task) => {
+    if (currentFilter === "active") return !task.completed;
+    if (currentFilter === "completed") return task.completed;
+    return true;
+  });
+
+  editingTaskId = filteredTasks[taskIndex].id;
+
+  taskInput.value = taskText;
+
   document.getElementById("submitBtn").textContent = "Update Task";
+
+  taskInput.focus();
 };
 
 // Delete A Task
