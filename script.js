@@ -25,7 +25,7 @@ try {
 
 let currentFilter = "all";
 
-const saveTask = () => {
+const saveTasks = () => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 };
 
@@ -109,7 +109,7 @@ const addTask = () => {
 
   tasks.push(newTask);
 
-  saveTask();
+  saveTasks();
 
   taskInput.value = "";
 
