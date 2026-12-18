@@ -154,7 +154,25 @@ const editTask = (ele) => {
 
 // Delete A Task
 const deleteTask = (ele) => {
-  const deleteTaskText = ele.parentNode.previousElementSibling;
+  const taskItem = ele.closest(".task-item");
+
+  editingTaskId = Number(taskItem.dataset.id);
+
+  const confirmed = confirm("Are you sure you want to delete this task?");
+
+  if (!confirmed) {
+    return;
+  }
+
+  tasks = tasks.filter((task) => {
+    return task.id !== editingTaskId;
+  });
+
+  saveTasks();
+
+  renderTasks();
+
+  console.log(tasks);
 };
 
 renderTasks();
