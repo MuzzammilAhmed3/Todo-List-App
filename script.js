@@ -24,6 +24,7 @@ try {
 }
 
 let currentFilter = "all";
+let editingTaskId = null;
 
 const saveTasks = () => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
@@ -82,8 +83,8 @@ const renderTasks = () => {
             <span class="task-text">${task.text}</span>
 
             <div class="task-actions">
-              <button type="button" class="action-btn edit-btn" data-action="edit" onClick="editTask(${this})">Edit</button>
-              <button type="button" class="action-btn delete-btn" data-action="delete" onClick="deleteTask(${this})">
+              <button type="button" class="action-btn edit-btn" data-action="edit" onClick="editTask(this)">Edit</button>
+              <button type="button" class="action-btn delete-btn" data-action="delete" onClick="deleteTask(this)">
                 Delete
               </button>
             </div>
@@ -99,15 +100,33 @@ const addTask = () => {
 
   if (taskText === "") return;
 
-  let id = 1;
+  // Update existing task
+  if (editingTaskId !== null) {
+    tasks = tasks.map((task) => {
+      if (task.id === editingTaskId) {
+        return {
+          ...task,
+          text: taskText,
+        };
+      }
 
-  const newTask = {
-    id: id++,
-    text: taskText,
-    completed: false,
-  };
+      return task;
+    });
 
-  tasks.push(newTask);
+    editingTaskId = null;
+    document.getElementById("submitBtn").innerHTML = `<i class="fa-solid fa-plus"></i> Add Task`;
+  }
+
+  // Add New Task
+  else {
+    const newTask = {
+      id: Date.now(),
+      text: taskText,
+      completed: false,
+    };
+
+    tasks.push(newTask);
+  }
 
   saveTasks();
 
@@ -120,13 +139,17 @@ const addTask = () => {
 
 // Edit A Task
 const editTask = (ele) => {
-  console.log(ele);
-  
+  const taskItem = ele.closest(".task-item");
+
+  const taskText = taskItem.querySelector(".task-text").textContent
+
+  taskInput.value = editTaskText;
+  document.getElementById("submitBtn").textContent = "Update Task";
 };
 
 // Delete A Task
 const deleteTask = (ele) => {
-  console.log(ele);
+  const deleteTaskText = ele.parentNode.previousElementSibling;
 };
 
 renderTasks();
