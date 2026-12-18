@@ -143,15 +143,7 @@ const editTask = (ele) => {
 
   const taskText = taskItem.querySelector(".task-text").textContent;
 
-  const taskIndex = Array.from(taskList.children).indexOf(taskItem);
-
-  const filteredTasks = tasks.filter((task) => {
-    if (currentFilter === "active") return !task.completed;
-    if (currentFilter === "completed") return task.completed;
-    return true;
-  });
-
-  editingTaskId = filteredTasks[taskIndex].id;
+  editingTaskId = Number(taskItem.dataset.id);
 
   taskInput.value = taskText;
 
