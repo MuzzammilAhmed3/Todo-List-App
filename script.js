@@ -82,8 +82,8 @@ const renderTasks = () => {
             <span class="task-text">${task.text}</span>
 
             <div class="task-actions">
-              <button type="button" class="action-btn edit-btn" data-action="edit">Edit</button>
-              <button type="button" class="action-btn delete-btn" data-action="delete">
+              <button type="button" class="action-btn edit-btn" data-action="edit" onClick="editTask(${this})">Edit</button>
+              <button type="button" class="action-btn delete-btn" data-action="delete" onClick="deleteTask(${this})">
                 Delete
               </button>
             </div>
@@ -116,6 +116,17 @@ const addTask = () => {
   renderTasks();
 
   taskInput.focus();
+};
+
+// Edit A Task
+const editTask = (ele) => {
+  console.log(ele);
+  
+};
+
+// Delete A Task
+const deleteTask = (ele) => {
+  console.log(ele);
 };
 
 renderTasks();
