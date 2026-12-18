@@ -102,9 +102,6 @@ const addTask = () => {
 
   // Update existing task
   if (editingTaskId !== null) {
-    console.log(editingTaskId);
-    return
-    
     tasks = tasks.map((task) => {
       if (task.id === editingTaskId) {
         return {
