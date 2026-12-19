@@ -209,8 +209,9 @@ clearCompleted.addEventListener("click", () => {
   }
   if (!confirm("Are you sure you want to clear all complted tasks?")) return;
   tasks = tasks.filter((task) => !task.completed);
+
+  saveTasks();
+  renderTasks();
 });
-
-
 
 renderTasks();
