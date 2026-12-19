@@ -173,6 +173,8 @@ const deleteTask = (ele) => {
   renderTasks();
 };
 
-
+taskList.addEventListener("change", (event) => {
+  console.log(taskList.children.);
+});
 
 renderTasks();
