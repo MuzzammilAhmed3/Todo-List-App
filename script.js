@@ -189,5 +189,16 @@ taskList.addEventListener("change", (event) => {
   renderTasks();
 });
 
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach((item) => item.classList.remove("active"));
+
+    button.classList.add("active");
+    currentFilter = button.dataset.filter;
+
+    renderTasks();
+  });
+});
+
 
 renderTasks();
