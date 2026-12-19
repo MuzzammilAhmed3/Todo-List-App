@@ -200,5 +200,17 @@ filterButtons.forEach((button) => {
   });
 });
 
+clearCompleted.addEventListener("click", () => {
+  const completedCount = tasks.filter((task) => task.completed).length;
+
+  if (completedCount === 0) {
+    alert("There are no completed tasks to clear.");
+    return;
+  }
+  if (!confirm("Are you sure you want to clear all complted tasks?")) return;
+  tasks = tasks.filter((task) => !task.completed);
+});
+
+
 
 renderTasks();
