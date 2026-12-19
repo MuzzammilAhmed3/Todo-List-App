@@ -171,8 +171,8 @@ const deleteTask = (ele) => {
   saveTasks();
 
   renderTasks();
-
-  console.log(tasks);
 };
+
+
 
 renderTasks();
