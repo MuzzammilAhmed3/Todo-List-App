@@ -174,7 +174,20 @@ const deleteTask = (ele) => {
 };
 
 taskList.addEventListener("change", (event) => {
-  console.log(taskList.children.);
+  if (!event.target.classList.contains("checkbox")) return;
+
+  const taskItem = event.target.closest(".task-item");
+
+  if (!taskItem) return;
+
+  const task = tasks.find((task) => task.id === Number(taskItem.dataset.id));
+  if (!task) return;
+
+  task.completed = event.target.checked;
+
+  saveTasks();
+  renderTasks();
 });
+
 
 renderTasks();
