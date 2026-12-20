@@ -32,16 +32,30 @@ const saveTasks = () => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 };
 
+const applyTheme = (theme) => {
+  const isDark = theme === "dark";
+
+  if (isDark) {
+    document.body.classList.add("dark");
+    themeToggle.innerHTML = `<i class="fa-solid fa-sun"></i> <span>Light mode</span>`;
+  } else {
+    document.body.classList.remove("dark");
+    themeToggle.innerHTML = `<i class="fa-solid fa-moon"></i> <span>Dark mode</span>`;
+  }
+};
+
+const savedTheme = localStorage.getItem("taskflow-theme");
+if (savedTheme) {
+  applyTheme(savedTheme);
+}
+
 themeToggle.addEventListener("click", () => {
-  document.body.classList.toggle("dark");
+  const isCurrentlyDark = document.body.classList.contains("dark");
+  const newTheme = isCurrentlyDark ? "light" : "dark";
 
-  const isDark = document.body.classList.contains("dark");
+  applyTheme(newTheme);
+  localStorage.setItem("taskflow-theme", newTheme);
 
-  themeToggle.innerHTML = isDark
-    ? `<i class="fa-solid fa-sun"></i> <span>Light mode</span>`
-    : `<i class="fa-solid fa-moon"></i> <span>Dark mode</span>`;
-
-  localStorage.setItem("taskflow-theme", isDark ? "dark" : "light");
   console.log(localStorage.getItem("taskflow-theme"));
 });
 
