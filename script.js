@@ -41,7 +41,8 @@ themeToggle.addEventListener("click", () => {
     ? `<i class="fa-solid fa-sun"></i> <span>Light mode</span>`
     : `<i class="fa-solid fa-moon"></i> <span>Dark mode</span>`;
 
-  localStorage.setItem("taskflow-theme", isDark ? "light" : "dark");
+  localStorage.setItem("taskflow-theme", isDark ? "dark" : "light");
+  console.log(localStorage.getItem("taskflow-theme"));
 });
 
 const updateStats = () => {
