@@ -33,7 +33,9 @@ const saveTasks = () => {
 };
 
 themeToggle.addEventListener("click", () => {
-  document.body.classList.toggle("light");
+  document.body.classList.toggle(
+    localStorage.getItem("taskflow-theme") === "light" ? "light" : "dark",
+  );
 
   const isLight = document.body.classList.contains("light");
 
@@ -41,7 +43,7 @@ themeToggle.addEventListener("click", () => {
     ? `<i class="fa-solid fa-sun"></i> <span>Light mode</span>`
     : `<i class="fa-solid fa-moon"></i> <span>Dark mode</span>`;
 
-  localStorage.setItem("taskflow-theme", isLight ? "dark" : "light");
+  localStorage.setItem("taskflow-theme", isLight ? "light" : "dark");
 });
 
 const updateStats = () => {

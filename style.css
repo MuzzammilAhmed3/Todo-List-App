@@ -38,6 +38,24 @@
   --motion-slow: all 0.3s;
 }
 
+body.dark {
+  --text-color: #e2e8f0;
+  --secondary-text: #a3b1c6;
+  --muted-color: #8291a8;
+  --white-color: #111827;
+  --background-color: #1e293b;
+  --border-color: #334155;
+  --input-border: #475569;
+
+  --body-background: linear-gradient(135deg, #0f172a, #111827);
+  --light-background: #263449;
+  --hover-background: #202d42;
+  --surface-color: #182235;
+  --primary-light: #312e81;
+
+  --main-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
 body {
   font-family: "Segoe UI", Arial, sans-serif;
   background: var(--body-background);
