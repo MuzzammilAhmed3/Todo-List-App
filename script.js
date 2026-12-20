@@ -8,6 +8,8 @@ const remainingTasks = document.getElementById("remainingTasks");
 const emptyState = document.getElementById("emptyState");
 const clearCompleted = document.getElementById("clearCompleted");
 
+const themeToggle = document.getElementById("themeToggle");
+
 const filterButtons = document.querySelectorAll("[data-filter]");
 
 let tasks = [];
@@ -30,12 +32,22 @@ const saveTasks = () => {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 };
 
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("light");
+
+  const isLight = document.body.classList.contains("light");
+
+  themeToggle.innerHTML = isLight
+    ? `<i class="fa-solid fa-sun"></i> <span>Light mode</span>`
+    : `<i class="fa-solid fa-moon"></i> <span>Dark mode</span>`;
+
+  localStorage.setItem("taskflow-theme", isLight ? "dark" : "light");
+});
+
 const updateStats = () => {
   const total = tasks.length;
 
-  const completed = tasks.filter((task) => {
-    return task.completed;
-  }).length;
+  const completed = tasks.filter((task) => task.completed).length;
 
   const remaining = total - completed;
 
