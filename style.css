@@ -21,6 +21,7 @@
   --body-background: linear-gradient(135deg, #eef2ff, #f8fafc);
   --light-background: #f1f5f9;
   --hover-background: #fafaff;
+  --surface-color: #fff;
   --primary-light: #e0e7ff;
 
   --main-shadow: 0 15px 45px rgba(15, 23, 42, 0.08);
@@ -43,11 +44,12 @@ body {
   min-height: 100vh;
   padding: 40px var(--space-md);
   color: var(--text-color);
+  transition: var(--motion-fast);
 }
 
 .app-container {
   width: 100%;
-  max-width: 700px;
+  max-width: 760px;
   margin: auto;
   background: var(--white-color);
   padding: var(--space-xl);
@@ -60,9 +62,19 @@ body {
   margin-bottom: 30px;
 }
 
-.logo {
+.header-top,
+.logo,
+.task-controls {
   display: flex;
   align-items: center;
+}
+
+.header-top {
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.logo {
   justify-content: center;
   gap: var(--space-sm);
   margin-bottom: var(--space-xs);
@@ -87,6 +99,16 @@ body {
 .app-header p {
   color: var(--secondary-text);
   font-size: 15px;
+}
+
+.theme-toggle {
+  padding: 9px 12px;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  font-size: 15px;
+  cursor: pointer;
 }
 
 .stats {
@@ -158,8 +180,6 @@ body {
 }
 
 .task-controls {
-  display: flex;
-  align-items: center;
   justify-content: space-between;
   gap: var(--space-sm);
   margin: var(--space-lg) 0 20px;
