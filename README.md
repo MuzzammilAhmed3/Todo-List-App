@@ -63,7 +63,6 @@ While building this project, I practiced:
 - [ ] Add task due dates and reminders.
 - [ ] Add task priority levels (Low, Medium, High).
 - [ ] Add search functionality.
-- [ ] Add dark and light mode.
 - [ ] Add task categories.
 - [ ] Add drag-and-drop task sorting.
 - [ ] Add user authentication.
