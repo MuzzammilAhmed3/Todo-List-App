@@ -103,10 +103,10 @@ body {
   height: 38px;
   display: grid;
   place-items: center;
-  color: var(--white-color);
+  color: #fff;
   background: var(--primary-color);
   border-radius: var(--space-sm);
-  font-size: 22px;
+  font-size: 26px;
   font-weight: bolder;
 }
 
