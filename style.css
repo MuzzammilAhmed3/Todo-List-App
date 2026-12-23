@@ -463,4 +463,28 @@ body {
   .app-container {
     padding: 20px 16px;
   }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+  }
+
+  .logo h1 {
+    font-size: 23px;
+  }
+
+  .theme-toggle {
+    padding: 8px 9px;
+    font-size: 13px;
+  }
+
+  .app-header p {
+    margin-top: 6px;
+    font-size: 14px;
+  }
 }
