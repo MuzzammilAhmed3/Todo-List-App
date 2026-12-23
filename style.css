@@ -440,4 +440,17 @@ body {
   .stat-card h2 {
     font-size: 21px;
   }
+
+  .task-controls {
+    flex-wrap: wrap;
+  }
+
+  .clear-btn {
+    margin-left: auto;
+  }
+
+  .app-footer {
+    font-size: 13px;
+    line-height: 1.5;
+  }
 }
