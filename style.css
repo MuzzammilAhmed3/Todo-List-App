@@ -424,4 +424,20 @@ body {
   .theme-toggle span {
     display: none;
   }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 14px 6px;
+  }
+
+  .stat-card span {
+    font-size: 13px;
+  }
+
+  .stat-card h2 {
+    font-size: 21px;
+  }
 }
