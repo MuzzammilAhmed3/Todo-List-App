@@ -487,4 +487,61 @@ body {
     margin-top: 6px;
     font-size: 14px;
   }
+
+  .stats {
+    gap: 6px;
+  }
+
+  .stat-card {
+    padding: 12px 4px;
+  }
+
+  .stat-card span {
+    font-size: 12px;
+  }
+
+  .stat-card h2 {
+    font-size: 22px;
+  }
+
+  .taskForm {
+    flex-direction: column;
+  }
+
+  #taskInput,
+  .submitBtn {
+    min-height: 44px;
+  }
+
+  .submitBtn {
+    padding: 0 var(--space-md);
+  }
+
+  .task-controls {
+    align-items: flex-start;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .filter-btn,
+  .clear-btn,
+  .action-btn {
+    min-height: 40px;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .empty-state {
+    padding: 32px 8px;
+  }
 }
