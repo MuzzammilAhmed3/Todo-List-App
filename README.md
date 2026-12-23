@@ -15,7 +15,6 @@ A modern, responsive, and interactive To-Do List App built using **HTML5, CSS3, 
 - Keeps tasks saved after refreshing the browser.
 - Displays an empty state when no tasks are available.
 - Shows a message when no tasks match the selected filter.
-- Prevents empty tasks from being added.
 - Supports task descriptions up to 120 characters.
 - Modern and clean user interface.
 - Responsive design for mobile and desktop.
