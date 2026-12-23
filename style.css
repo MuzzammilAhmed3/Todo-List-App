@@ -456,4 +456,11 @@ body {
 }
 
 @media (max-width: 420px) {
+  body {
+    padding: 14px 10px;
+  }
+
+  .app-container {
+    padding: 20px 16px;
+  }
 }
