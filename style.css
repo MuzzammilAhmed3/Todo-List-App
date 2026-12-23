@@ -409,6 +409,19 @@ body {
     border-radius: 16px;
   }
 
+  .app-header {
+    margin-bottom: 24px;
+  }
 
+  .logo h1 {
+    font-size: 26px;
+  }
+
+  .theme-toggle {
+    padding: 7px;
+  }
+
+  .theme-toggle span {
+    display: none;
+  }
 }
-
