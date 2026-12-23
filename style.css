@@ -398,3 +398,17 @@ body {
     transform: translateY(0);
   }
 }
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .app-container {
+    padding: 24px 20px;
+    border-radius: 16px;
+  }
+
+
+}
+
