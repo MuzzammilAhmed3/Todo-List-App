@@ -455,6 +455,45 @@ body.dark .confirm-modal p {
   color: #bbb;
 }
 
+.modal-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--motion-fast) ease;
+}
+
+.cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+body.dark .cancel-btn {
+  background: #444;
+  color: #fff;
+}
+
+.confirm-btn {
+  background: var(--danger-color);
+  color: #fff;
+}
+
+.cancel-btn:hover {
+  opacity: 0.8;
+}
+
+.confirm-btn:hover {
+  background: #c62828;
+}
 
 @keyframes fadeIn {
   from {
