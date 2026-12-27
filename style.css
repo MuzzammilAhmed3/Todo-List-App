@@ -402,11 +402,6 @@ body {
   transition: var(--motion-fast) ease;
 }
 
-.modal-overlay.model {
-  justify-content: start;
-  z-index: 9998;
-}
-
 .modal-overlay.active {
   opacity: 1;
   visibility: visible;
