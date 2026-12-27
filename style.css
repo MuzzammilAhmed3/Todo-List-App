@@ -387,6 +387,51 @@ body {
   font-size: 13px;
 }
 
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--motion-fast) ease;
+}
+
+.modal-overlay.model {
+  justify-content: start;
+  z-index: 9998;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.confirm-modal {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: var(--space-md);
+
+  transform: scale(0.85);
+  transition: var(--motion-slow) ease;
+}
+
+.modal-overlay.active .confirm-modal {
+  transform: scale(1);
+}
+
+body.dark .confirm-modal {
+  background: #252525;
+  color: #fff;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;
