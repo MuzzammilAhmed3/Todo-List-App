@@ -413,6 +413,7 @@ body {
   max-width: 400px;
   padding: 30px;
   border-radius: var(--space-md);
+  text-align: center;
 
   transform: scale(0.85);
   transition: var(--motion-slow) ease;
@@ -426,6 +427,19 @@ body.dark .confirm-modal {
   background: #252525;
   color: #fff;
 }
+.modal-icon {
+  width: 65px;
+  height: 65px;
+  background: #ffe5e5;
+  color: var(--danger-color);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  margin: 0 auto 20px;
+}
+
+
 
 @keyframes fadeIn {
   from {
