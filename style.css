@@ -491,6 +491,10 @@ body.dark .cancel-btn {
   color: #fff;
 }
 
+.confirm-btn.hide {
+  display: none;
+}
+
 .cancel-btn:hover {
   opacity: 0.8;
 }
