@@ -1,25 +1,20 @@
 # TaskFlow – Todo List App
 
-A modern, responsive, and interactive To-Do List App built using **HTML5, CSS3, and Vanilla JavaScript**. It features a clean and user-friendly interface that helps you organize daily tasks, track your productivity, and manage your work efficiently. Tasks are automatically saved in the browser using Local Storage, so they remain available even after refreshing the page.
+A modern, responsive, and interactive Todo List App built using **HTML5, CSS3, and Vanilla JavaScript**. It features a clean and user-friendly interface that helps you organize daily tasks, track your productivity, and manage your work efficiently. Tasks are automatically saved in the browser using Local Storage, so they remain available even after refreshing the page.
 
 ## Features
 
-- Add new tasks.
-- Edit existing tasks.
-- Delete tasks with confirmation.
-- Mark tasks as completed or active.
-- Filter tasks by All, Active, and Completed.
-- Task statistics showing total, completed, and remaining tasks.
-- Clear all completed tasks at once.
-- Automatically saves tasks using Local Storage.
-- Keeps tasks saved after refreshing the browser.
-- Displays an empty state when no tasks are available.
-- Shows a message when no tasks match the selected filter.
-- Supports task descriptions up to 120 characters.
-- Modern and clean user interface.
-- Responsive design for mobile and desktop.
-- Smooth animations and hover effects.
-- Fast and lightweight with no external JavaScript frameworks.
+- **Add Tasks:** Quickly add new tasks to your list.
+- **Edit Tasks:** Update existing tasks whenever needed.
+- **Delete Tasks:** Remove individual tasks with a confirmation modal.
+- **Mark as Completed:** Mark tasks as completed using checkboxes.
+- **Task Filters:** View all, active, or completed tasks.
+- **Task Statistics:** See total, completed, and remaining task counts in real time.
+- **Clear Completed Tasks:** Remove all completed tasks after confirmation.
+- **Dark Mode:** Switch between light and dark themes.
+- **Local Storage:** Automatically save tasks and theme preferences in the browser.
+- **Responsive Design:** Works on desktops, tablets, and mobile devices.
+- **Confirmation Modal:** Helps prevent accidental deletion.
 
 ## Technologies Used
 
@@ -31,13 +26,32 @@ A modern, responsive, and interactive To-Do List App built using **HTML5, CSS3, 
 ## Project Structure
 
 ```text
-taskflow-todo-list/
+Todo-List-App/
 │
 ├── index.html       # Main HTML structure
 ├── style.css        # Application styling
 ├── script.js        # Application functionality
 └── README.md        # Project documentation
 ```
+
+## 💾 Data Storage
+
+TaskFlow uses the browser's **Local Storage** to persist data:
+
+- Tasks are saved under the `tasks` key.
+- Theme preferences are saved under the `taskflow-theme` key.
+- Saved data remains available after refreshing or reopening the browser, provided browser storage has not been cleared.
+
+**Note:** Data is stored locally in the browser. It is not synchronized across different devices or browsers.
+
+## 📱 Responsive Design
+
+TaskFlow is designed to provide a consistent experience across:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Mobile phones
 
 ## 🧠 What I Learned
 
@@ -59,6 +73,8 @@ While building this project, I practiced:
 
 ## 🔮 Future Improvements
 
+Possible enhancements for future versions include:
+
 - [ ] Add task due dates and reminders.
 - [ ] Add task priority levels (Low, Medium, High).
 - [ ] Add search functionality.
@@ -78,6 +94,12 @@ Feel free to fork this repository, make improvements, and submit a pull request.
 ## License
 
 This project is open-source and available under the MIT License.
+
+## 👨‍💻 Author
+
+**Muhammad Muzzammil Ahmed**
+
+- GitHub: https://github.com/MuzzammilAhmed3/Todo-List-App
 
 ---
 
