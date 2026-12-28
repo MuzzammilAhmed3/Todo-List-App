@@ -185,19 +185,18 @@ const deleteTask = (ele) => {
 
   editingTaskId = Number(taskItem.dataset.id);
 
-  const confirmed = confirm("Are you sure you want to delete this task?");
+  openModal(
+    "Delete Task?",
+    "Are you sure you want to delete this task? This action cannot be undone?",
+    "Yes, Delete",
+    () => {
+      tasks = tasks.filter((task) => task.id !== editingTaskId);
 
-  if (!confirmed) {
-    return;
-  }
+      saveTasks();
 
-  tasks = tasks.filter((task) => {
-    return task.id !== editingTaskId;
-  });
-
-  saveTasks();
-
-  renderTasks();
+      renderTasks();
+    },
+  );
 };
 
 taskList.addEventListener("change", (event) => {
@@ -240,5 +239,23 @@ clearCompleted.addEventListener("click", () => {
   saveTasks();
   renderTasks();
 });
+
+const confirmModal = document.getElementById("confirmModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalMessage = document.getElementById("modalMessage");
+const cancelModal = document.getElementById("cancelModal");
+const confirmAction = document.getElementById("confirmAction");
+
+let pendingAction = null;
+
+const openModal = (title, message, buttonText, action) => {
+  modalTitle.textContent = title;
+  modalMessage.textContent = message;
+  confirmAction.textContent = buttonText;
+
+  pendingAction = action;
+
+  confirmModal.classList.add("active");
+};
 
 renderTasks();
