@@ -290,7 +290,7 @@ body {
 .task-checkbox::after {
   content: "";
   position: absolute;
-  left: 6px;
+  left: 7px;
   top: 2px;
   width: 5px;
   height: 10px;
