@@ -55,8 +55,6 @@ themeToggle.addEventListener("click", () => {
 
   applyTheme(newTheme);
   localStorage.setItem("taskflow-theme", newTheme);
-
-  console.log(localStorage.getItem("taskflow-theme"));
 });
 
 const updateStats = () => {
@@ -287,11 +285,19 @@ const closeModal = () => {
 
 cancelModal.addEventListener("click", closeModal);
 
-confirmModal.addEventListener("click" , (event) => {
-  if (event.target === confirmModal) {
-    closeModal()
+confirmAction.addEventListener("click", () => {
+  if (pendingAction) {
+    pendingAction();
   }
-})
+
+  closeModal();
+});
+
+confirmModal.addEventListener("click", (event) => {
+  if (event.target === confirmModal) {
+    closeModal();
+  }
+});
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
