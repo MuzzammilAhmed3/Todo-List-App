@@ -439,6 +439,10 @@ body.dark .confirm-modal {
   margin: 0 auto 20px;
 }
 
+.modal-icon.hide {
+  display: none;
+}
+
 .confirm-modal h3 {
   font-size: 22px;
   margin-bottom: var(--space-sm);
