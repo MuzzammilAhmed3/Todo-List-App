@@ -267,7 +267,20 @@ const openModal = (title, message, buttonText, action) => {
 
   pendingAction = action;
 
+  if (pendingAction === null) {
+    confirmModal.querySelector(".modal-icon").classList.add("hide");
+    confirmAction.classList.add("hide");
+    cancelModal.textContent = buttonText;
+  }
+
   confirmModal.classList.add("active");
 };
+
+const closeModal = () => {
+  confirmModal.classList.remove("active");
+  pendingAction = null;
+};
+
+cancelModal.addEventListener("click", closeModal);
 
 renderTasks();
