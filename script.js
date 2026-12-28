@@ -271,6 +271,10 @@ const openModal = (title, message, buttonText, action) => {
     confirmModal.querySelector(".modal-icon").classList.add("hide");
     confirmAction.classList.add("hide");
     cancelModal.textContent = buttonText;
+  } else {
+    confirmModal.querySelector(".modal-icon").classList.remove("hide");
+    confirmAction.classList.remove("hide");
+    cancelModal.textContent = "Cancel";
   }
 
   confirmModal.classList.add("active");
@@ -282,5 +286,17 @@ const closeModal = () => {
 };
 
 cancelModal.addEventListener("click", closeModal);
+
+confirmModal.addEventListener("click" , (event) => {
+  if (event.target === confirmModal) {
+    closeModal()
+  }
+})
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeModal();
+  }
+});
 
 renderTasks();
