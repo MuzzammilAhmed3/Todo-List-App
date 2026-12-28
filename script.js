@@ -230,14 +230,26 @@ clearCompleted.addEventListener("click", () => {
   const completedCount = tasks.filter((task) => task.completed).length;
 
   if (completedCount === 0) {
-    alert("There are no completed tasks to clear.");
+    openModal(
+      "No Completed Tasks!",
+      "There are no completed tasks available to clear.",
+      "Okay",
+      null,
+    );
     return;
   }
-  if (!confirm("Are you sure you want to clear all complted tasks?")) return;
-  tasks = tasks.filter((task) => !task.completed);
 
-  saveTasks();
-  renderTasks();
+  openModal(
+    "Clear Completed Tasks?",
+    `Are you sure you want to delete all ${completedCount} completed tasks? This action cannot be undone.`,
+    "Clear All",
+    () => {
+      tasks = tasks.filter((task) => !task.completed);
+
+      saveTasks();
+      renderTasks();
+    },
+  );
 });
 
 const confirmModal = document.getElementById("confirmModal");
