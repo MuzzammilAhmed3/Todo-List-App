@@ -711,5 +711,10 @@ body.dark .cancel-btn {
     gap: var(--space-xs);
   }
 
-  .modal-actions
+  .modal-actions button {
+    font-size: 12px;
+    padding: 8px;
+    border-radius: 7px;
+  }
 }
+ 
