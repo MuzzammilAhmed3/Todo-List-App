@@ -569,6 +569,17 @@ body.dark .cancel-btn {
     font-size: 13px;
     line-height: 1.5;
   }
+
+  .confirm-modal {
+    max-width: 70%;
+    padding: var(--space-lg);
+  }
+
+  .modal-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+  }
 }
 
 @media (max-width: 420px) {
